@@ -1,7 +1,7 @@
 Please edit this page with links to your homework!
 
 ## Project #1 - Screenshots:
-* [Carlie Yutong Zhang/ ALbertWAYS CHANGING; QuoraChina; Amazon-the Best Day](http://www.carlieyz.com/2018/01/27/detourning-the-web-w1/)
+* [Carlie Yutong Zhang/ ALbertWAYS CHANGING; QuoraChina; Amazon-the Best Day](http://www.carlieyz.com/2018/01/27/detourning-the-web-w1/ ;target="_blank")
 * [Student Name/Project Title](https://linktodocumentation.com)
 * [Student Name/Project Title](https://linktodocumentation.com)
 
