@@ -15,6 +15,7 @@ Please edit this page with links to your homework!
 * [Koji Gmail/Coincheck/Youtube](https://github.com/sleepy-maker/Detourning-Web/blob/master/assignment1/readme.md)
 * [Shelley Hu: China on WSJ, comment section on Twitter, liberal arts graduates on Facebook](https://www.shelleyhu.net/detourning-the-web)
 * [Andrew McCausland](http://blog.andrewmccausland.net/2018/01/29/detourning-the-web-project-1-screenshots/)
+* [Youjin Chung](https://youjin-chung-pgjj.squarespace.com/config/pages/59b72c89e975f59fae8159b0)
 
 ## Project #2 - The List (part one):
 
