@@ -16,6 +16,7 @@ Please edit this page with links to your homework!
 * [Shelley Hu: China on WSJ, comment section on Twitter, liberal arts graduates on Facebook](https://www.shelleyhu.net/detourning-the-web)
 * [Andrew McCausland](http://blog.andrewmccausland.net/2018/01/29/detourning-the-web-project-1-screenshots/)
 * [Youjin Chung](https://youjin-chung-pgjj.squarespace.com/config/pages/59b72c89e975f59fae8159b0)
+* Or Fleisher | [Github](https://drive.google.com/file/d/12SX1BUzsrnqrCx-mQVBJeeoRuy3AnuWx/view?usp=sharing) | [Racial Bias?](https://drive.google.com/file/d/1rRiN95CbDLMC2vAl1CEtS8ABctgjgd-v/view?usp=sharing) | [Shitbox](https://drive.google.com/file/d/1CVGPMQkDAF9WRPcpokhNtLzB4WzvesYM/view?usp=sharing)
 
 ## Project #2 - The List (part one):
 
