@@ -8,6 +8,7 @@ Please edit this page with links to your homework!
 * [Patrick Presto] | [Coindesk](https://s3.amazonaws.com/detourning/coindesk.png) | [EaterNY](https://s3.amazonaws.com/detourning/Eater.png) | [CurbedNY](https://s3.amazonaws.com/detourning/curbed.png)
 * [Katya Rozanova] | [Marina Abramovic Takes a Hard Look at Consumerism](https://static1.squarespace.com/static/56dc7cdf60b5e9cd54960548/t/5a6e61eb9140b70ed96dad11/1517183472914/?format=2500w) | [Amazon Prices Made Equal ](https://static1.squarespace.com/static/56dc7cdf60b5e9cd54960548/t/5a6e61b7c83025f9baae963f/1517183426190/Large+GIF+%28580x722%29.gif?format=1500w) | [Trump Sings Aria to Cancer Patient](https://static1.squarespace.com/static/56dc7cdf60b5e9cd54960548/t/5a6e621524a694fb9382da3b/1517183518378/?format=1500w)
 * [Yuhao Ko/ Farfetch; 8Maple; CNN](http://www.yuhaoko.com/2018/01/29/screenshots/)
+* [Yeonhee Lee] | [Amazon / Giphy / Twitter](http://www.yeonheelee.com/dw-week-1/)
 
 ## Project #2 - The List (part one):
 
