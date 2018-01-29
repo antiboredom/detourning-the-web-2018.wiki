@@ -10,6 +10,7 @@ Please edit this page with links to your homework!
 * [Yuhao Ko/ Farfetch; 8Maple; CNN](http://www.yuhaoko.com/2018/01/29/screenshots/)
 * [Yeonhee Lee] | [Amazon / Giphy / Twitter](http://www.yeonheelee.com/dw-week-1/)
 * [Jenny Lim: Cayman Luxe, Fox News, Detourning Syllabus](http://jlimetc.tumblr.com/post/170264769872)
+* [David Temchulla: This is not a painting, Can't Bear to Watch, Guess there are other places to live](http://www.temchulla.work/detouring-the-web/2018/1/29/assignment-1))
 
 ## Project #2 - The List (part one):
 
