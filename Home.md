@@ -2,7 +2,7 @@ Please edit this page with links to your homework!
 
 ## Project #1 - Screenshots:
 * [Carlie Yutong Zhang/ ALbertWAYS CHANGING; QuoraChina; Amazon-the Best Day](http://www.carlieyz.com/2018/01/27/detourning-the-web-w1/)
-* [Student Name/Project Title](https://linktodocumentation.com)
+* [Ellen Nickles/Self Search Portrait, Baby Donut Heads, & Strictly Platonic](https://ellennickles.com/itpblog/2018/1/28/week-1-altered-websites)
 * [Student Name/Project Title](https://linktodocumentation.com)
 
 ## Project #2 - The List (part one):
