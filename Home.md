@@ -1,6 +1,7 @@
 Please edit this page with links to your homework!
 
 ## Project #1 - Screenshots:
+* [Alden Jones / Cambridge Analytica; Seasteading Institute; Peter Thiel](https://github.com/miamiww/Detourning/tree/master/1Week/AssignmentScreenshots)
 * [Carlie Yutong Zhang/ ALbertWAYS CHANGING; QuoraChina; Amazon-the Best Day](http://www.carlieyz.com/2018/01/27/detourning-the-web-w1/)
 * [Ellen Nickles / Self Search Portrait, Baby Donut Heads, & Strictly Platonic](https://ellennickles.com/itpblog/2018/1/28/week-1-altered-websites)
 * [Amanda Lee/Oak+Fort, Instagram(never log out), Amazon(forever loading)](http://www.amandamj-lee.com/2018/01/29/841/)
