@@ -14,6 +14,7 @@ Please edit this page with links to your homework!
 * [David Temchulla: This is not a painting, Can't Bear to Watch, Guess there are other places to live](http://www.temchulla.work/detouring-the-web/2018/1/29/assignment-1))
 * [Koji Gmail/Coincheck/Youtube](https://github.com/sleepy-maker/Detourning-Web/blob/master/assignment1/readme.md)
 * [Shelley Hu: China on WSJ, comment section on Twitter, liberal arts graduates on Facebook](https://www.shelleyhu.net/detourning-the-web)
+* [Andrew McCausland](http://blog.andrewmccausland.net/2018/01/29/detourning-the-web-project-1-screenshots/)
 
 ## Project #2 - The List (part one):
 
