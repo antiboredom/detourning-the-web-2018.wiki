@@ -19,7 +19,6 @@ Please edit this page with links to your homework!
 * Or Fleisher | [Github](https://drive.google.com/file/d/12SX1BUzsrnqrCx-mQVBJeeoRuy3AnuWx/view?usp=sharing) | [Racial Bias?](https://drive.google.com/file/d/1rRiN95CbDLMC2vAl1CEtS8ABctgjgd-v/view?usp=sharing) | [Shitbox](https://drive.google.com/file/d/1CVGPMQkDAF9WRPcpokhNtLzB4WzvesYM/view?usp=sharing)
 
 ## Project #2 - The List (part one):
-* Carlie Yutong Zhang | [Worldcat book search list(all the books about dick)](https://github.com/CarlieZYT/Detourning_the_web/blob/master/W2/dick_book_list.txt)  [gif](https://raw.githubusercontent.com/CarlieZYT/Detourning_the_web/master/W2/dick_book_list.gif)
 
 ## Project #2 - The List (part two):
 
