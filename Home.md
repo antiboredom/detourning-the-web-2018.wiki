@@ -25,6 +25,7 @@ Please edit this page with links to your homework!
 * [James Huang - Rotten Tomatoes Headlines](http://www.jhjameshuang.com/blog/detourning/week2/)
 * [Amanda Lee - yelp: speakeasy list in NYC](http://www.amandamj-lee.com/2018/02/05/week2/)
 * [Or Fleisher - PornHub](https://github.com/juniorxsound/DTW-2018/blob/master/week2/Long%20List.ipynb)
+* Carlie Yutong Zhang | [Worldcat book search list(all the books about dick)](https://github.com/CarlieZYT/Detourning_the_web/blob/master/W2/dick_book_list.txt)  [gif](https://raw.githubusercontent.com/CarlieZYT/Detourning_the_web/master/W2/dick_book_list.gif) But will do another list after we learn how to work with js website
 ## Project #2 - The List (part two):
 
 ## Project #3 - Image:
