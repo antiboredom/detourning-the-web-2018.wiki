@@ -21,6 +21,7 @@ Please edit this page with links to your homework!
 ## Project #2 - The List (part one):
 * [Ellen Nickles - autocompleteme](https://ellennickles.com/itpblog/2018/2/3/week-2-the-list-part-1)
 * [Yeonhee Lee - Urban Dictionary](http://www.yeonheelee.com/dtw-week02/)
+* [Patrick Presto - NYT Modern Love](https://github.com/letspresto/detourning-the-web/blob/master/project1/modern_love_headlines.md)
 ## Project #2 - The List (part two):
 
 ## Project #3 - Image:
