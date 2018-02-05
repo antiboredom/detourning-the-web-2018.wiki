@@ -23,6 +23,7 @@ Please edit this page with links to your homework!
 * [Yeonhee Lee - Urban Dictionary](http://www.yeonheelee.com/dtw-week02/)
 * [Patrick Presto - NYT Modern Love](https://github.com/letspresto/detourning-the-web/blob/master/project1/modern_love_headlines.md)
 * [James Huang - Rotten Tomatoes Headlines](http://www.jhjameshuang.com/blog/detourning/week2/)
+* [Amanda Lee - yelp: speakeasy list in NYC](http://www.amandamj-lee.com/2018/02/05/week2/)
 ## Project #2 - The List (part two):
 
 ## Project #3 - Image:
