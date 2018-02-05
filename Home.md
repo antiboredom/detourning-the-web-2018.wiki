@@ -29,7 +29,7 @@ Please edit this page with links to your homework!
 * [Shelley Hu - Craigslist Strictly Platonic](https://github.com/shelleyhu123/strictly_platonic)
 * [Alden Jones - Yahoo Answers](https://github.com/miamiww/Detourning/tree/master/2Week/assignment)
 * [Yuhao Ko - Fox News](http://www.yuhaoko.com/2018/02/05/list-of-fox-news/)
-
+* [Koji Kanao - Google Image Search -ART-](https://github.com/sleepy-maker/Detourning-Web/tree/master/assignment2)
 ## Project #2 - The List (part two):
 
 ## Project #3 - Image:
