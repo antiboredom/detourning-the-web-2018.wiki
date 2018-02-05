@@ -28,6 +28,8 @@ Please edit this page with links to your homework!
 * Carlie Yutong Zhang | [Worldcat book search list(all the books about dick)](https://github.com/CarlieZYT/Detourning_the_web/blob/master/W2/dick_book_list.txt)  [gif](https://raw.githubusercontent.com/CarlieZYT/Detourning_the_web/master/W2/dick_book_list.gif) But will do another list after we learn how to work with js website
 * [Shelley Hu - Craigslist Strictly Platonic](https://github.com/shelleyhu123/strictly_platonic)
 * [Alden Jones - Yahoo Answers](https://github.com/miamiww/Detourning/tree/master/2Week/assignment)
+* [Yuhao Ko - Fox News](http://www.yuhaoko.com/2018/02/05/list-of-fox-news/)
+
 ## Project #2 - The List (part two):
 
 ## Project #3 - Image:
