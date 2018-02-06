@@ -30,7 +30,7 @@ Please edit this page with links to your homework!
 * [Alden Jones - Yahoo Answers](https://github.com/miamiww/Detourning/tree/master/2Week/assignment)
 * [Yuhao Ko - Fox News](http://www.yuhaoko.com/2018/02/05/list-of-fox-news/)
 * [Koji Kanao - Google Image Search -ART-](https://github.com/sleepy-maker/Detourning-Web/tree/master/assignment2)
-* [Katya Rozanova efficiency wiki](https://github.com/Rozanova/detourning/blob/master/wiki_how_efficiency) or [wiki how to save money](https://github.com/Rozanova/detourning/blob/master/how_to_save_) or [amazon reviews that start with 'my husband loves this product' or describing someone else's experience of it that the reviewer purchased the product for maybe]
+* [Katya Rozanova efficiency wiki](https://github.com/Rozanova/detourning/blob/master/wiki_how_efficiency) or [wiki tips on how to save money turned into "you are" statements](https://github.com/Rozanova/detourning/blob/master/how_to_save_) or [amazon reviews that start with 'my husband loves this product' or describing someone else's experience of it that the reviewer purchased the product for maybe]
 ## Project #2 - The List (part two):
 
 ## Project #3 - Image:
