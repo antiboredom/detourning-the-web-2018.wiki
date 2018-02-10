@@ -33,7 +33,7 @@ Please edit this page with links to your homework!
 * [Katya Rozanova efficiency wiki](https://github.com/Rozanova/detourning/blob/master/wiki_how_efficiency) or [wiki tips on how to save money turned into "you are" statements](https://github.com/Rozanova/detourning/blob/master/how_to_save_) or [amazon reviews that start with 'my husband loves this product' or describing someone else's experience of it that the reviewer purchased the product for maybe]
 
 ## Project #2 - The List (part two): 
-* Carlie Yutong Zhang | [DickCat](http://carlieyutongzhang.com/DickCat) [Codes](https://github.com/CarlieZYT/Detourning_the_web/tree/master/W3)
+* Carlie Yutong Zhang | [DickCat](http://carlieyutongzhang.com/DickCat)  [(Codes)](https://github.com/CarlieZYT/Detourning_the_web/tree/master/W3)
 
 ## Project #3 - Image:
 
