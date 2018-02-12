@@ -46,6 +46,7 @@ Please edit this page with links to your homework!
 * [Koji Kanao | cutting edge & old](https://github.com/sleepy-maker/Detourning-Web/tree/master/assignment3)
 * [Or Fleisher | Pornhub sculpture](https://github.com/juniorxsound/DTW-2018/tree/master/week3)
 * [Patrick Presto | Modern Love reviews](https://www.instagram.com/p/BfHTslnhytg/?taken-by=letspresto)
+* [Shelley Hu | love letters]
 ## Project #3 - Image:
 
 ## Project #4 - Automatic Browsing:
