@@ -31,13 +31,13 @@ Please edit this page with links to your homework!
 * [Yuhao Ko - Fox News](http://www.yuhaoko.com/2018/02/05/list-of-fox-news/)
 * [Koji Kanao - Google Image Search -ART-](https://github.com/sleepy-maker/Detourning-Web/tree/master/assignment2)
 * [Katya Rozanova efficiency wiki](https://github.com/Rozanova/detourning/blob/master/wiki_how_efficiency) or [wiki tips on how to save money turned into "you are" statements](https://github.com/Rozanova/detourning/blob/master/how_to_save_) or [amazon reviews that start with 'my husband loves this product' or describing someone else's experience of it that the reviewer purchased the product for maybe]
-
+* [David Temchulla - Youtube Comments](http://www.temchulla.work/detouring-the-web/2018/2/12/assignment-2)
 ## Project #2 - The List (part two): 
 * Carlie Yutong Zhang | [DickCat](http://carlieyutongzhang.com/DickCat)  [(Codes)](https://github.com/CarlieZYT/Detourning_the_web/tree/master/W3)
 * Alden Jones | [The Good Old Days](https://soundcloud.com/miamiworldwide/the-good-old-days/s-ZyI7a)
 * Ellen Nickles | [the answers, sometimes, and the future](https://ellennickles.com/itpblog/2018/2/11/week-3-the-list-part-2)
 * Yeonhee Lee | [Urban Dictionary (Part 2)](http://www.yeonheelee.com/category/02/detouring-the-web/) 
-
+* David Temchulla | [Youtube Comments (Part 2)](http://www.temchulla.work/detouring-the-web/2018/2/12/assignment-3) 
 ## Project #3 - Image:
 
 ## Project #4 - Automatic Browsing:
