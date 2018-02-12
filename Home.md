@@ -42,7 +42,7 @@ Please edit this page with links to your homework!
 * Yuhao Ko.| [Crazy News](http://www.yuhaoko.com/2018/02/12/list-application/)
 * James Huang | [Movie News Calendar](http://www.jhjameshuang.com/blog/detourning/week3-movie-news-calendar/)
 * Katya Rozanova | To be performed live: [Moonlight Sonata and Capital Vol 1 comments and reviews read using my voice generated via Lyrabird](http://www.katyarozanova.com/blog-1/2018/2/12/reading-amazon-reviews-of-capital-vol-1)
-* Ziyu He | [are you ready for love] (http://documentation.ziyuhe.co/detouringtheweb_areyoureadyforlove)
+* Ziyu He | [are you ready for love](http://documentation.ziyuhe.co/detouringtheweb_areyoureadyforlove)
 ## Project #3 - Image:
 
 ## Project #4 - Automatic Browsing:
