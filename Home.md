@@ -43,7 +43,7 @@ Please edit this page with links to your homework!
 * James Huang | [Movie News Calendar](http://www.jhjameshuang.com/blog/detourning/week3-movie-news-calendar/)
 * Katya Rozanova | [Moonlight Sonata and Capital Vol 1 comments and reviews read using my voice generated via Lyrabird](http://www.katyarozanova.com/blog-1/2018/2/12/reading-amazon-reviews-of-capital-vol-1)
 * Ziyu He | [are you ready for love](http://documentation.ziyuhe.co/detouringtheweb_areyoureadyforlove)
-* [Koji Kanao cutting edge & old](https://github.com/sleepy-maker/Detourning-Web/tree/master/assignment3)
+* [Koji Kanao | cutting edge & old](https://github.com/sleepy-maker/Detourning-Web/tree/master/assignment3)
 ## Project #3 - Image:
 
 ## Project #4 - Automatic Browsing:
