@@ -39,6 +39,7 @@ Please edit this page with links to your homework!
 * Yeonhee Lee | [Urban Dictionary (Part 2)](http://www.yeonheelee.com/category/02/detouring-the-web/) 
 * David Temchulla | [Youtube Comments (Part 2)](http://www.temchulla.work/detouring-the-web/2018/2/12/assignment-3) 
 * Amanda Lee | [SPEAKEASY](http://www.amandamj-lee.com/2018/02/12/week3/) 
+* Yuhao Ko.| [Crazy News](http://www.yuhaoko.com/2018/02/12/list-application/)
 ## Project #3 - Image:
 
 ## Project #4 - Automatic Browsing:
