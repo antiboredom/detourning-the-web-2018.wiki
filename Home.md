@@ -35,6 +35,7 @@ Please edit this page with links to your homework!
 ## Project #2 - The List (part two): 
 * Carlie Yutong Zhang | [DickCat](http://carlieyutongzhang.com/DickCat)  [(Codes)](https://github.com/CarlieZYT/Detourning_the_web/tree/master/W3)
 * Alden Jones | [The Good Old Days](https://soundcloud.com/miamiworldwide/the-good-old-days/s-ZyI7a)
+* Ellen Nickles | [the answers, sometimes, and the future] (https://ellennickles.com/itpblog/2018/2/11/week-3-the-list-part-2)
 
 ## Project #3 - Image:
 
