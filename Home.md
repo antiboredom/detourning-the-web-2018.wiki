@@ -38,6 +38,7 @@ Please edit this page with links to your homework!
 * Ellen Nickles | [the answers, sometimes, and the future](https://ellennickles.com/itpblog/2018/2/11/week-3-the-list-part-2)
 * Yeonhee Lee | [Urban Dictionary (Part 2)](http://www.yeonheelee.com/category/02/detouring-the-web/) 
 * David Temchulla | [Youtube Comments (Part 2)](http://www.temchulla.work/detouring-the-web/2018/2/12/assignment-3) 
+* Amanda Lee | [SKEAKEASY](http://www.amandamj-lee.com/2018/02/12/week3/) 
 ## Project #3 - Image:
 
 ## Project #4 - Automatic Browsing:
