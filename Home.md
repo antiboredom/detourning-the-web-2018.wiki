@@ -30,7 +30,7 @@ Please edit this page with links to your homework!
 * [Alden Jones - Yahoo Answers](https://github.com/miamiww/Detourning/tree/master/2Week/assignment)
 * [Yuhao Ko - Fox News](http://www.yuhaoko.com/2018/02/05/list-of-fox-news/)
 * [Koji Kanao - Google Image Search -ART-](https://github.com/sleepy-maker/Detourning-Web/tree/master/assignment2)
-* [Katya Rozanova efficiency wiki](https://github.com/Rozanova/detourning/blob/master/wiki_how_efficiency) or [wiki tips on how to save money turned into "you are" statements](https://github.com/Rozanova/detourning/blob/master/how_to_save_) or [amazon reviews of Capital v 1, read in my voice] () 
+* [Katya Rozanova - comments on 2 hours of moonlight sonata intro looped] (https://github.com/Rozanova/detourning/blob/master/hw3/comments_moonlight.json) [amazon reviews of Capital v 1] 
 * [David Temchulla - Youtube Comments](http://www.temchulla.work/detouring-the-web/2018/2/12/assignment-2)
 ## Project #2 - The List (part two): 
 * Carlie Yutong Zhang | [DickCat](http://carlieyutongzhang.com/DickCat)  [(Codes)](https://github.com/CarlieZYT/Detourning_the_web/tree/master/W3)
@@ -41,8 +41,9 @@ Please edit this page with links to your homework!
 * Amanda Lee | [SPEAKEASY](http://www.amandamj-lee.com/2018/02/12/week3/) 
 * Yuhao Ko.| [Crazy News](http://www.yuhaoko.com/2018/02/12/list-application/)
 * James Huang | [Movie News Calendar](http://www.jhjameshuang.com/blog/detourning/week3-movie-news-calendar/)
-* Katya Rozanova | To be performed live: [Moonlight Sonata and Capital Vol 1 comments and reviews read using my voice generated via Lyrabird](http://www.katyarozanova.com/blog-1/2018/2/12/reading-amazon-reviews-of-capital-vol-1)
+* Katya Rozanova | [Moonlight Sonata and Capital Vol 1 comments and reviews read using my voice generated via Lyrabird](http://www.katyarozanova.com/blog-1/2018/2/12/reading-amazon-reviews-of-capital-vol-1)
 * Ziyu He | [are you ready for love](http://documentation.ziyuhe.co/detouringtheweb_areyoureadyforlove)
+
 ## Project #3 - Image:
 
 ## Project #4 - Automatic Browsing:
