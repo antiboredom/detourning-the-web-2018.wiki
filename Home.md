@@ -36,6 +36,7 @@ Please edit this page with links to your homework!
 * Carlie Yutong Zhang | [DickCat](http://carlieyutongzhang.com/DickCat)  [(Codes)](https://github.com/CarlieZYT/Detourning_the_web/tree/master/W3)
 * Alden Jones | [The Good Old Days](https://soundcloud.com/miamiworldwide/the-good-old-days/s-ZyI7a)
 * Ellen Nickles | [the answers, sometimes, and the future](https://ellennickles.com/itpblog/2018/2/11/week-3-the-list-part-2)
+* [Yeonhee Lee - Urban Dictionary (Part 2)](http://www.yeonheelee.com/category/02/detouring-the-web/) 
 
 ## Project #3 - Image:
 
