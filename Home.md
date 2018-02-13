@@ -32,6 +32,8 @@ Please edit this page with links to your homework!
 * [Koji Kanao - Google Image Search -ART-](https://github.com/sleepy-maker/Detourning-Web/tree/master/assignment2)
 * [Katya Rozanova - comments on 2 hours of moonlight sonata intro looped] (https://github.com/Rozanova/detourning/blob/master/hw3/comments_moonlight.json) [amazon reviews of Capital v 1] 
 * [David Temchulla - Youtube Comments](http://www.temchulla.work/detouring-the-web/2018/2/12/assignment-2)
+* [Andrew McCausland – AirBnB Experiences(http://blog.andrewmccausland.net/2018/02/13/detourning-the-web-assignment-2-airbnb-experiences/)
+
 ## Project #2 - The List (part two): 
 * Carlie Yutong Zhang | [DickCat](http://carlieyutongzhang.com/DickCat)  [(Codes)](https://github.com/CarlieZYT/Detourning_the_web/tree/master/W3)
 * Alden Jones | [The Good Old Days](https://soundcloud.com/miamiworldwide/the-good-old-days/s-ZyI7a)
