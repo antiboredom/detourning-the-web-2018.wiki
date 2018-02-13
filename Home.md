@@ -42,11 +42,12 @@ Please edit this page with links to your homework!
 * Yuhao Ko.| [Crazy News](http://www.yuhaoko.com/2018/02/12/list-application/)
 * James Huang | [Movie News Calendar](http://www.jhjameshuang.com/blog/detourning/week3-movie-news-calendar/)
 * Katya Rozanova | [Moonlight Sonata and Capital Vol 1 comments and reviews read using my voice generated via Lyrabird](http://www.katyarozanova.com/blog-1/2018/2/12/reading-amazon-reviews-of-capital-vol-1)
-* Ziyu He | [are you ready for love](http://documentation.ziyuhe.co/)
+* Ziyu He | [are you ready for love](http://documentation.ziyuhe.co/detouringtheweb_areyoureadyforlove)
 * [Koji Kanao | cutting edge & old](https://github.com/sleepy-maker/Detourning-Web/tree/master/assignment3)
 * [Or Fleisher | Pornhub sculpture](https://github.com/juniorxsound/DTW-2018/tree/master/week3)
 * [Patrick Presto | Modern Love reviews](https://www.instagram.com/p/BfHTslnhytg/?taken-by=letspresto)
 * Shelley Hu | love letters
+* Andrew McCausland | AirBnb Experiences
 ## Project #3 - Image:
 
 ## Project #4 - Automatic Browsing:
