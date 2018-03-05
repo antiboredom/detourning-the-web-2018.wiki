@@ -38,7 +38,7 @@ Please edit this page with links to your homework!
 * Carlie Yutong Zhang | [DickCat](http://carlieyutongzhang.com/DickCat)  [(Codes)](https://github.com/CarlieZYT/Detourning_the_web/tree/master/W3)
 * Alden Jones | [The Good Old Days](https://soundcloud.com/miamiworldwide/the-good-old-days/s-ZyI7a)
 * Ellen Nickles | [the answers, sometimes, and the future](https://ellennickles.com/itpblog/2018/2/11/week-3-the-list-part-2)
-* Yeonhee Lee | [Urban Dictionary (Part 2)](http://www.yeonheelee.com/category/02/detouring-the-web/) 
+* Yeonhee Lee | [Urban Dictionary (Part 2)](http://www.yeonheelee.com/dtw-week03/) 
 * David Temchulla | [Youtube Comments (Part 2)](http://www.temchulla.work/detouring-the-web/2018/2/12/assignment-3) 
 * Amanda Lee | [SPEAKEASY](http://www.amandamj-lee.com/2018/02/12/week3/) 
 * Yuhao Ko.| [Crazy News](http://www.yuhaoko.com/2018/02/12/list-application/)
