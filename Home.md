@@ -51,5 +51,6 @@ Please edit this page with links to your homework!
 * Shelley Hu | love letters
 * [Andrew McCausland | AirBnb Experiences](https://github.com/mccap079/detourningTheWeb_airBnbExperiences)
 ## Project #3 - Image:
+*[Yeonhee Lee | Chris Van Allsburg](http://www.yeonheelee.com/dtw-week06/)
 
 ## Project #4 - Automatic Browsing:
