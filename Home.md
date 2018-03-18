@@ -52,5 +52,6 @@ Please edit this page with links to your homework!
 * [Andrew McCausland | AirBnb Experiences](https://github.com/mccap079/detourningTheWeb_airBnbExperiences)
 ## Project #3 - Image:
 * Yeonhee Lee | [Chris Van Allsburg](https://github.com/yeony102/DTW2018/tree/master/Week06)
+* Carlie Yutong Zhang | [Impression watching impressionism](https://github.com/CarlieZYT/Detourning_the_web/blob/master/Mid_Term/From_Van_Gogh_20*20.md) [Video](https://youtu.be/AI-kSbmHNRU)
 
 ## Project #4 - Automatic Browsing:
