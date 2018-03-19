@@ -56,7 +56,7 @@ Please edit this page with links to your homework!
 * Ellen Nickles | [Top Rep$](https://ellennickles.com/itpblog/2018/3/18/week-7-top-reps)
 * James Huang | [4 Panel Comic](http://www.jhjameshuang.com/blog/detourning/hw3/)
 * [Andrew McCausland](http://blog.andrewmccausland.net/2018/03/19/detourning-the-web-assignment-3/)
-* Patrick Presto | [DCGAN of currency](https://s3.amazonaws.com/100currency/500e.gif) | [3000 epochs](https://s3.amazonaws.com/100currency/3000e_failed.gif) | [3000 epochs / slower fps](https://s3.amazonaws.com/100currency/3000_failed2.gif)
+* Patrick Presto | [tsne](https://s3.amazonaws.com/100currency/currency_back.jpg)|[DCGAN of currency](https://s3.amazonaws.com/100currency/500e.gif) | [3000 epochs](https://s3.amazonaws.com/100currency/3000e_failed.gif) | [3000 epochs / slower fps](https://s3.amazonaws.com/100currency/3000_failed2.gif)
 * Koji Kanao | [DCGAN of Art]()
 * Yuhao Ko | [Graffiti](http://www.yuhaoko.com/2018/03/19/image-processing-of-python/)
 * Or Fleisher | [Reconstructing history](http://volume.gl/#20180318-212647)
