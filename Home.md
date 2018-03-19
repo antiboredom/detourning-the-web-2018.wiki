@@ -55,5 +55,6 @@ Please edit this page with links to your homework!
 * Carlie Yutong Zhang | [Impression watching impressionism](https://github.com/CarlieZYT/Detourning_the_web/blob/master/Mid_Term/From_Van_Gogh_20*20.md) [Video](https://youtu.be/AI-kSbmHNRU)
 * Ellen Nickles | [Top Rep$](https://ellennickles.com/itpblog/2018/3/18/week-7-top-reps)
 * James Huang | [4 Panel Comic](http://www.jhjameshuang.com/blog/detourning/hw3/)
+* Or Fleisher | [Reconstructing history](http://volume.gl/#20180318-212647)
 
 ## Project #4 - Automatic Browsing:
