@@ -58,5 +58,6 @@ Please edit this page with links to your homework!
 * [Andrew McCausland](http://blog.andrewmccausland.net/2018/03/19/detourning-the-web-assignment-3/)
 * Patrick Presto | [DCGAN of currency](https://s3.amazonaws.com/100currency/500e.gif) | [3000 epochs](https://s3.amazonaws.com/100currency/3000e_failed.gif) | [3000 epochs / slower fps](https://s3.amazonaws.com/100currency/3000_failed2.gif)
 * Koji Kanao | [DCGAN of Art]()
+* Yuhao Ko | [Graffiti](http://www.yuhaoko.com/2018/03/19/image-processing-of-python/)
 
 ## Project #4 - Automatic Browsing:
