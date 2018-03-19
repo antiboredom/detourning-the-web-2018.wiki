@@ -60,5 +60,5 @@ Please edit this page with links to your homework!
 * Koji Kanao | [DCGAN of Art]()
 * Yuhao Ko | [Graffiti](http://www.yuhaoko.com/2018/03/19/image-processing-of-python/)
 * Or Fleisher | [Reconstructing history](http://volume.gl/#20180318-212647)
-
+* Youjin Chung | [The Portrait of Hashtags](https://www.youjin.fyi/blog-1/2018/3/19/detourning-the-web-portrait-of-hashtags)
 ## Project #4 - Automatic Browsing:
