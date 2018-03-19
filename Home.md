@@ -18,6 +18,7 @@ Please edit this page with links to your homework!
 * [Youjin Chung](https://youjin-chung-pgjj.squarespace.com/config/pages/59b72c89e975f59fae8159b0)
 * Or Fleisher | [Github](https://drive.google.com/file/d/12SX1BUzsrnqrCx-mQVBJeeoRuy3AnuWx/view?usp=sharing) | [Racial Bias?](https://drive.google.com/file/d/1rRiN95CbDLMC2vAl1CEtS8ABctgjgd-v/view?usp=sharing) | [Shitbox](https://drive.google.com/file/d/1CVGPMQkDAF9WRPcpokhNtLzB4WzvesYM/view?usp=sharing)
 
+
 ## Project #2 - The List (part one):
 * [Ellen Nickles - autocompleteme](https://ellennickles.com/itpblog/2018/2/3/week-2-the-list-part-1)
 * Yeonhee Lee | [Urban Dictionary](https://github.com/yeony102/DTW2018/tree/master/Week02)
@@ -61,4 +62,6 @@ Please edit this page with links to your homework!
 * Yuhao Ko | [Graffiti](http://www.yuhaoko.com/2018/03/19/image-processing-of-python/)
 * Or Fleisher | [Reconstructing history](http://volume.gl/#20180318-212647)
 * Youjin Chung | [The Portrait of Hashtags](https://www.youjin.fyi/blog-1/2018/3/19/detourning-the-web-portrait-of-hashtags)
+* David Temchulla | ["Verb List Compilation: Actions to Relate to Oneself"](https://vimeo.com/260852074)
+* David Temchulla | ["Move"](https://vimeo.com/260851870)
 ## Project #4 - Automatic Browsing:
