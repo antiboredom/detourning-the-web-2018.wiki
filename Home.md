@@ -61,6 +61,7 @@ Please edit this page with links to your homework!
 * Koji Kanao | [DCGAN of Art]()
 * Yuhao Ko | [Graffiti](http://www.yuhaoko.com/2018/03/19/image-processing-of-python/)
 * Or Fleisher | [Reconstructing history](http://volume.gl/#20180318-212647)
+* Alden Jones | [Cambridge Analytica, Generative Conference Talks, FaceWorld](http://blog.alden.website/2018/03/19/three-video-projects)
 * Youjin Chung | [The Portrait of Hashtags](https://www.youjin.fyi/blog-1/2018/3/19/detourning-the-web-portrait-of-hashtags)
 * David Temchulla | ["Verb List Compilation: Actions to Relate to Oneself"](https://vimeo.com/260852074)
 * David Temchulla | ["Move"](https://vimeo.com/260851870)
