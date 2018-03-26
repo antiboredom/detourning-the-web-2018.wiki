@@ -65,5 +65,5 @@ Please edit this page with links to your homework!
 * Youjin Chung | [The Portrait of Hashtags](https://www.youjin.fyi/blog-1/2018/3/19/detourning-the-web-portrait-of-hashtags)
 * David Temchulla | ["Verb List Compilation: Actions to Relate to Oneself"](https://vimeo.com/260852074)
 * David Temchulla | ["Move"](https://vimeo.com/260851870)
-* Katya Rozanova | ["Conferences, Doors, Screens, Men, & Alien Men"] ("http://www.katyarozanova.com/blog-1/video-projects") 
+* Katya Rozanova | ["Conferences, Portals, Men, & Alien Men" & "Species Goodbye by Maria Falconetti"] ("http://www.katyarozanova.com/blog-1/video-projects") 
 ## Project #4 - Automatic Browsing:
