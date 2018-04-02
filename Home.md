@@ -67,4 +67,5 @@ Please edit this page with links to your homework!
 * David Temchulla | ["Move"](https://vimeo.com/260851870)
 * Katya Rozanova | ["Screens", "A Species Goodbye"](http://www.katyarozanova.com/blog-1/video-projects) 
 * Ziyu He | [frameframe : 000_ENERGY.MP4, 001_WINNING.MP4, 003_WATERFALL.MP4](http://documentation.ziyuhe.co/detouringtheweb_frameframe)
-## Project #4 - Automatic Browsing:
+## Project #4 - Make a bot:
+* Name [Link](http://link.com)
