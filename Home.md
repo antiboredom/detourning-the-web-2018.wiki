@@ -71,3 +71,4 @@ Please edit this page with links to your homework!
 * Name [Link](http://link.com)
 * Ellen | [Vintage Fountains](https://ellennickles.com/itpblog/2018/3/31/week-9-vintage-fountains)
 * Yeonhee Lee | [Fortune Teller](https://github.com/yeony102/DTW2018/tree/master/Week09) 
+* Patrick | [Modern Love Generator](https://twitter.com/ModernLoveme)
