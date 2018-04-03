@@ -73,3 +73,4 @@ Please edit this page with links to your homework!
 * Yeonhee Lee | [Fortune Teller](https://github.com/yeony102/DTW2018/tree/master/Week09) 
 * Patrick | [Modern Love Generator](https://twitter.com/ModernLoveme)
 * Youjin Chung | [Tweet Reader](https://www.youjin.fyi/blog-1/2018/3/26/voice-tweet-reader)
+* Koji | [Github Trend Bot](https://twitter.com/github_trendbot)
