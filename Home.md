@@ -34,6 +34,7 @@ Please edit this page with links to your homework!
 * [Katya Rozanova - comments on 2 hours of moonlight sonata intro looped] (https://github.com/Rozanova/detourning/blob/master/hw3/comments_moonlight.json) [amazon reviews of Capital v 1] 
 * [David Temchulla - Youtube Comments](http://www.temchulla.work/detouring-the-web/2018/2/12/assignment-2)
 * [Andrew McCausland – AirBnB Experiences](http://blog.andrewmccausland.net/2018/02/13/detourning-the-web-assignment-2-airbnb-experiences/)
+* Youjin Chung | [Scrapping Urban Dictionary](https://www.youjin.fyi/blog-1/2018/2/5/detourning-the-web-scraping-urban-dics)
 
 ## Project #2 - The List (part two): 
 * Carlie Yutong Zhang | [DickCat](http://carlieyutongzhang.com/DickCat)  [(Codes)](https://github.com/CarlieZYT/Detourning_the_web/tree/master/W3)
