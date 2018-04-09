@@ -74,3 +74,4 @@ Please edit this page with links to your homework!
 * Patrick | [Modern Love Generator](https://twitter.com/ModernLoveme)
 * Koji | [Github Trend Bot](https://twitter.com/github_trendbot)
 * James | [Twitter Hashtag Email Bot](http://www.jhjameshuang.com/blog/detourning/hw4/)
+* Carlie Yutong Zhang | Dickbooks Email bot | [screenshot1](https://raw.githubusercontent.com/CarlieZYT/Detourning_the_web/master/w7/bot1.png) | [screenshot2](https://raw.githubusercontent.com/CarlieZYT/Detourning_the_web/master/w7/bot2.png)
