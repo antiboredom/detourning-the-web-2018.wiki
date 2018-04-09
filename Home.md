@@ -75,3 +75,4 @@ Please edit this page with links to your homework!
 * Koji | [Github Trend Bot](https://twitter.com/github_trendbot)
 * James | [Twitter Hashtag Email Bot](http://www.jhjameshuang.com/blog/detourning/hw4/)
 * Carlie Yutong Zhang | Dickbooks Email bot | [screenshot1](https://raw.githubusercontent.com/CarlieZYT/Detourning_the_web/master/w7/bot1.png) | [screenshot2](https://raw.githubusercontent.com/CarlieZYT/Detourning_the_web/master/w7/bot2.png)
+* Youjin Chung | [Tweet Reader](https://www.youjin.fyi/blog-1/2018/3/26/voice-tweet-reader)
