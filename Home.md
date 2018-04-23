@@ -90,3 +90,4 @@ Please edit this page with links to your homework!
 * Yuhao | [InstaGlobe]()
 * Or Fleisher | [PressKit.py]()
 * David Temchulla| self portrait
+* Amanda | [half&half](http://www.amandamj-lee.com/2018/04/23/detourning-the-web-halfhalf/)
