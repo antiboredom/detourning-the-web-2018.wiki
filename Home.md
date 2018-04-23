@@ -86,3 +86,4 @@ Please edit this page with links to your homework!
 * Alden | [Welcome To](https://github.com/miamiww/Detourning/tree/master/final_project)
 * Shelley | [project link](https://www.shelleyhu.net/detourning-the-web)
 * Yeonhee | [Final Project](http://www.yeonheelee.com/dtw-week11-final-project/)
+* James | [Movie Title Translation]( http://www.jhjameshuang.com/blog/detourning/final-project/)
