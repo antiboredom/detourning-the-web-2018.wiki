@@ -68,6 +68,7 @@ Please edit this page with links to your homework!
 * David Temchulla | ["Move"](https://vimeo.com/260851870)
 * Katya Rozanova | ["Screens", "A Species Goodbye"](http://www.katyarozanova.com/blog-1/video-projects) 
 * Ziyu He | [frameframe : 000_ENERGY.MP4, 001_WINNING.MP4, 003_WATERFALL.MP4](http://documentation.ziyuhe.co/detouringtheweb_frameframe)
+
 ## Project #4 - Make a bot:
 * Name [Link](http://link.com)
 * Ellen | [Vintage Fountains](https://ellennickles.com/itpblog/2018/3/31/week-9-vintage-fountains)
@@ -77,3 +78,6 @@ Please edit this page with links to your homework!
 * James | [Twitter Hashtag Email Bot](http://www.jhjameshuang.com/blog/detourning/hw4/)
 * Carlie Yutong Zhang | Dickbooks Email bot | [screenshot1](https://raw.githubusercontent.com/CarlieZYT/Detourning_the_web/master/w7/bot1.png) | [screenshot2](https://raw.githubusercontent.com/CarlieZYT/Detourning_the_web/master/w7/bot2.png)
 * Youjin Chung | [Tweet Reader](https://www.youjin.fyi/blog-1/2018/3/26/voice-tweet-reader)
+
+## Final
+* Name [Link](http://link.com)
