@@ -83,6 +83,5 @@ Please edit this page with links to your homework!
 * Name | [Link](http://link.com)
 * Koji | [easyGAN](https://pypi.org/project/easygan/)
 * Ellen | [America Dumps](https://ellennickles.com/itpblog/2018/4/22/week-12-america-dumps)
-* Alden | [Welcome To]
-* Amanda | [Half&Half](http://www.amandamj-lee.com/2018/04/23/detourning-the-web-halfhalf/)
+* Alden | [Welcome To](https://github.com/miamiww/Detourning/tree/master/final_project)
 
