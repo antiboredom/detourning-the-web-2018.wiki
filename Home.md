@@ -89,3 +89,4 @@ Please edit this page with links to your homework!
 * James | [Movie Title Translation]( http://www.jhjameshuang.com/blog/detourning/final-project/)
 * Yuhao | [InstaGlobe]()
 * Or Fleisher | [PressKit.py]()
+* David Temchulla| self portrait
