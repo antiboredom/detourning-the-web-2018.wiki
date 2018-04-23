@@ -80,8 +80,8 @@ Please edit this page with links to your homework!
 * Youjin Chung | [Tweet Reader](https://www.youjin.fyi/blog-1/2018/3/26/voice-tweet-reader)
 
 ## Final
-* Name [Link](http://link.com)
-* Koji [easyGAN](https://pypi.org/project/easygan/)
-* Ellen [America Dumps](https://ellennickles.com/itpblog/2018/4/22/week-12-america-dumps)
-* Alden [Welcome To]
+* Name | [Link](http://link.com)
+* Koji | [easyGAN](https://pypi.org/project/easygan/)
+* Ellen | [America Dumps](https://ellennickles.com/itpblog/2018/4/22/week-12-america-dumps)
+* Alden | [Welcome To]
 
