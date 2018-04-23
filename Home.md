@@ -81,3 +81,5 @@ Please edit this page with links to your homework!
 
 ## Final
 * Name [Link](http://link.com)
+* Koji [easyGAN](https://pypi.org/project/easygan/)
+
