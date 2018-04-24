@@ -87,7 +87,7 @@ Please edit this page with links to your homework!
 * Shelley | [project link](https://www.shelleyhu.net/detourning-the-web)
 * Yeonhee | [Final Project](http://www.yeonheelee.com/dtw-week11-final-project/)
 * James | [Movie Title Translation]( http://www.jhjameshuang.com/blog/detourning/final-project/)
-* Yuhao | [InstaGlobe]()
+* Yuhao | [InstaGlobe](https://yuhaokosteven.github.io/InstaGlobe/)
 * Or Fleisher | [PressKit.py]()
 * David Temchulla| self portrait
 * Amanda | [half&half](http://www.amandamj-lee.com/2018/04/23/detourning-the-web-halfhalf/)
