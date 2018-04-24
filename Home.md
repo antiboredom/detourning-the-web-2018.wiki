@@ -96,3 +96,4 @@ Please edit this page with links to your homework!
 * Ziyu | [Cyber Dominatrix]
 * Youjin | [Suprememebot](https://www.instagram.com/suprememebot/)
 * Carlie | How I get a common name
+* Katya | [Bot that Books All the Office Hours with Sam](http://www.katyarozanova.com/blog-1/2018/4/24/bot-that-books-all-the-office-hours)
